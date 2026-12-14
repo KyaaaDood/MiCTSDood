@@ -1,0 +1,20 @@
+<resources>
+  <string name="fix_tile">Fix MiCTS</string>
+  <string name="fix_button">Fix\nMiCTS</string>
+  <string name="fixed">MiCTS fixed</string>
+  <string name="tile_no_perm">Permission missing: open MiCTSDood</string>
+  <string name="boot">Fix after restart</string>
+  <string name="daily">Fix once a day</string>
+  <string name="hint">For one-tap access, add the \"Fix MiCTS\" tile to your Quick Settings.</string>
+  <string name="no_perm">Permission missing. On your PC run:\nadb shell pm grant com.kyaaadood.mictsdood android.permission.WRITE_SECURE_SETTINGS</string>
+  <string name="ready">Ready to use</string>
+  <string name="last">Last fix: %1$s</string>
+  <string name="working">Restarting the assistant…</string>
+  <string name="tutorial">How to grant the permission</string>
+  <string name="by_phone">On this phone</string>
+  <string name="by_usb">With a PC (USB)</string>
+  <string name="copy">Copy command</string>
+  <string name="copied">Command copied</string>
+  <string name="steps_phone">1. Connect to Wi-Fi.\n\n2. Settings &gt; About phone: tap Build number 7 times.\n\n3. Developer options: turn on Wireless debugging.\n\n4. Install LADB (paid). Open it in split screen next to Settings.\n\n5. Tap Pair device with pairing code and enter the port and code in LADB.\n\n6. Paste this command in LADB and run it:\npm grant com.kyaaadood.mictsdood android.permission.WRITE_SECURE_SETTINGS\n\n7. Reopen MiCTSDood. You can then turn off Wireless debugging.\n\n8. Free option: start Shizuku with wireless debugging and run the same command in aShell You.</string>
+  <string name="steps_usb">1. Settings &gt; About phone: tap Build number 7 times.\n\n2. Developer options: turn on USB debugging.\n\n3. On the PC, download SDK Platform-Tools from Google and unzip it.\n\n4. Open the folder, type cmd in the address bar and press Enter.\n\n5. Connect the cable and accept Allow USB debugging on the phone.\n\n6. Run adb devices. Your phone should show as device.\n\n7. Run:\nadb shell pm grant com.kyaaadood.mictsdood android.permission.WRITE_SECURE_SETTINGS\n\n8. Reopen MiCTSDood. You can then unplug the cable.</string>
+</resources>

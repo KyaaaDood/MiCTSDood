@@ -1,0 +1,20 @@
+<resources>
+  <string name="fix_tile">Arreglar MiCTS</string>
+  <string name="fix_button">Arreglar\nMiCTS</string>
+  <string name="fixed">MiCTS arreglado</string>
+  <string name="tile_no_perm">Falta el permiso: abre MiCTSDood</string>
+  <string name="boot">Arreglar al reiniciar</string>
+  <string name="daily">Arreglar una vez al día</string>
+  <string name="hint">Para un toque desde fuera, agrega el botón \"Arreglar MiCTS\" a tus ajustes rápidos.</string>
+  <string name="no_perm">Falta el permiso. En la PC ejecuta:\nadb shell pm grant com.kyaaadood.mictsdood android.permission.WRITE_SECURE_SETTINGS</string>
+  <string name="ready">Listo para usar</string>
+  <string name="last">Último arreglo: %1$s</string>
+  <string name="working">Reiniciando el asistente…</string>
+  <string name="tutorial">Cómo dar el permiso</string>
+  <string name="by_phone">Desde el celular</string>
+  <string name="by_usb">Con PC (USB)</string>
+  <string name="copy">Copiar comando</string>
+  <string name="copied">Comando copiado</string>
+  <string name="steps_phone">1. Conéctate a una red Wi-Fi.\n\n2. Ajustes &gt; Acerca del teléfono: toca 7 veces el número de compilación.\n\n3. Opciones de desarrollador: activa Depuración inalámbrica.\n\n4. Instala LADB (de pago). Ábrela en pantalla dividida junto a Ajustes.\n\n5. Toca Vincular dispositivo con código y escribe el puerto y el código en LADB.\n\n6. Pega este comando en LADB y ejecútalo:\npm grant com.kyaaadood.mictsdood android.permission.WRITE_SECURE_SETTINGS\n\n7. Vuelve a abrir MiCTSDood. Ya puedes apagar la Depuración inalámbrica.\n\n8. Opción gratis: inicia Shizuku con depuración inalámbrica y ejecuta el mismo comando en aShell You.</string>
+  <string name="steps_usb">1. Ajustes &gt; Acerca del teléfono: toca 7 veces el número de compilación.\n\n2. Opciones de desarrollador: activa Depuración por USB.\n\n3. En la PC, descarga SDK Platform-Tools de Google y descomprímelo.\n\n4. Abre la carpeta, escribe cmd en la barra de direcciones y presiona Enter.\n\n5. Conecta el cable y acepta Permitir depuración por USB en el teléfono.\n\n6. Ejecuta adb devices. Tu teléfono debe aparecer como device.\n\n7. Ejecuta:\nadb shell pm grant com.kyaaadood.mictsdood android.permission.WRITE_SECURE_SETTINGS\n\n8. Vuelve a abrir MiCTSDood. Ya puedes desconectar el cable.</string>
+</resources>
